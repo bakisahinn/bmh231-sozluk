@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BMH231 Web Programlama kavramları ve örnekleri.">
+  <title>BMH231 Kavram Sözlüğü – Baki Şahin</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">BMH231 · WEB PROGRAMLAMA</p>
+      <h1>Kavram Sözlüğü</h1>
+      <p>Ders boyunca karşılaştığım web programlama kavramları, kısa açıklamalar ve örneklerle.</p>
+      <p class="author">Hazırlayan: Baki Şahin</p>
+    </div>
+  </header>
+  <div class="wrap">
+    <nav class="toolbar" aria-label="Kavram arama ve hafta seçimi">
+      <div class="search-box">
+        <label for="term-search">Kavramlarda ara</label>
+        <input id="term-search" type="search" placeholder="Ör. HTTP, JSON…">
+      </div>
+      <div class="week-filters" aria-label="Haftaya göre filtrele">
+        <button type="button" class="active">Tümü</button>
+        <button type="button">Hafta 3</button><button type="button">Hafta 4</button>
+        <button type="button">Hafta 5</button><button type="button">Hafta 6</button>
+        <button type="button">Hafta 7</button><button type="button">Hafta 8</button>
+        <button type="button">Hafta 9</button><button type="button">Hafta 10</button>
+        <button type="button">Hafta 11</button>
+      </div>
+    </nav>
+    <main>
+      <section aria-labelledby="cards-heading">
+        <div class="section-heading"><div><p class="eyebrow">TEMELDEN UYGULAMAYA</p><h2 id="cards-heading">Öne çıkan kavramlar</h2></div><p class="count">6 kavram · 6 hafta</p></div>
+        <div class="card-grid">
+          <article class="card"><p class="week">Hafta 3</p><h3>HTTP <span>Hypertext Transfer Protocol</span></h3><p>Tarayıcı ile web sunucusunun istek ve yanıt alışverişi yapmak için kullandığı iletişim kuralları bütünüdür.</p><p class="example"><strong>Örnek:</strong> Tarayıcı bir sayfayı açmak istediğinde sunucuya HTTP isteği gönderir.</p></article>
+          <article class="card"><p class="week">Hafta 4</p><h3>Commit <span>Commit</span></h3><p>Seçilmiş dosya değişikliklerini açıklayıcı bir mesajla Git geçmişine kaydeden noktadır.</p><p class="example"><strong>Örnek:</strong> Kartların yapısını tamamlayınca bunu “Kartlar eklendi” mesajıyla commit edebilirsin.</p></article>
+          <article class="card"><p class="week">Hafta 5</p><h3>Anlamsal HTML <span>Semantic HTML</span></h3><p>İçeriğin rolünü ve yapısını anlatan HTML etiketlerini amacına uygun kullanma yaklaşımıdır.</p><p class="example"><strong>Örnek:</strong> Sayfanın ana içeriğini belirtmek için <code>&lt;main&gt;</code> etiketi kullanılabilir.</p></article>
+          <article class="card"><p class="week">Hafta 6</p><h3>DOM <span>Document Object Model</span></h3><p>Tarayıcının HTML belgesini programların inceleyip değiştirebileceği ağaç biçimli bir yapıya dönüştürmesidir.</p><p class="example"><strong>Örnek:</strong> JavaScript DOM üzerinden bir başlığın metnini değiştirebilir.</p></article>
+          <article class="card"><p class="week">Hafta 7</p><h3>JSON <span>JavaScript Object Notation</span></h3><p>Yapılandırılmış veriyi metin olarak saklamak ve sistemler arasında taşımak için kullanılan biçimdir.</p><p class="example"><strong>Örnek:</strong> Kavram sözlüğündeki her madde alanları olan bir JSON nesnesi olarak tutulabilir.</p></article>
+          <article class="card"><p class="week">Hafta 9</p><h3>Bileşen <span>Component</span></h3><p>Arayüzün kendi sorumluluğu ve görünümü olan, tekrar kullanılabilir parçasıdır.</p><p class="example"><strong>Örnek:</strong> Bir kavram kartı farklı kavram verileriyle tekrar gösterilebilir.</p></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer><div class="wrap footer-inner"><span>BMH231 · Web Programlama</span><span>Öğrenci no: 16008125094</span><span>2026</span></div></footer>
+</body>
+</html>
