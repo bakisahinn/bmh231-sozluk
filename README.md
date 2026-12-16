@@ -1,0 +1,1 @@
+# bmh231-sozluk
